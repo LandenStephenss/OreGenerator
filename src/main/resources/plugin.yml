@@ -1,0 +1,6 @@
+name: OreGenerator
+version: 1.0
+main: com.olykir.oregenerator.OreGenerator
+api-version: 1.21
+author: Olykir
+description: Custom ore generator for cobblestone generators
